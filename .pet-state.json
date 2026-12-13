@@ -1,12 +1,12 @@
 {
   "username": "pooravrawat1",
-  "hunger": 90,
-  "happiness": 100,
-  "health": 90,
-  "energy": 100,
+  "hunger": 74,
+  "happiness": 99,
+  "health": 88,
+  "energy": 92,
   "level": 7,
-  "xp": 770,
+  "xp": 769,
   "stage": "teen",
   "last_commit_reward_date": "2026-08-30",
-  "last_updated": "2026-12-12T12:40:07.015906"
+  "last_updated": "2026-12-13T07:07:21.927610"
 }
